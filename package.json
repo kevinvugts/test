@@ -1,5 +1,8 @@
 {
   "name": "my-awesome-package",
   "version": "1.0.0",
-  "author": "Your Name <email@example.com> (https://example.com)"
+  "author": "Your Name <email@example.com> (https://example.com)",
+  "description": "Just a test",
+  "keywords": "some, random, keywords",
+  "homepage": "https://byebye.com"
 }
